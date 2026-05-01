@@ -1,0 +1,6 @@
+2026-05-01 21:42:00,045 - INFO - Successfully connected to Binance Futures Testnet.
+2026-05-01 21:42:00,046 - INFO - Attempting MARKET BUY order for BTCUSDT (Qty: 0.01)
+2026-05-01 21:42:00,195 - INFO - Order Success: OrderID 13096975425
+2026-05-01 21:42:12,247 - INFO - Successfully connected to Binance Futures Testnet.
+2026-05-01 21:42:12,248 - INFO - Attempting LIMIT SELL order for BTCUSDT (Qty: 0.01)
+2026-05-01 21:42:12,395 - INFO - Order Success: OrderID 13096975899
